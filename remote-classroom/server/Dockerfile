@@ -11,6 +11,7 @@ RUN npm install
 # Copy all server code
 COPY . .
 
+RUN npm install
 # Expose backend port
 EXPOSE 5000
 
